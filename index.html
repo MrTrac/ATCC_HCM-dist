@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ATCC HCM — Tải xuống ứng dụng</title>
   <meta name="description" content="Tải xuống ATCC HCM Dashboard — VATM nội bộ">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23238636'/%3E%3Ctext x='24' y='34' font-family='Arial Black%2CArial%2Csans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -325,7 +326,7 @@ const API  = `https://api.github.com/repos/${REPO}/releases?per_page=20`;
 const PLATFORMS = [
   {
     key: 'mac-arm',
-    icon: '',
+    icon: '💻',
     name: 'macOS',
     sub: 'Apple Silicon (M1+)',
     match: a => a.name.endsWith('.dmg') && a.name.includes('arm64'),
@@ -333,7 +334,7 @@ const PLATFORMS = [
   },
   {
     key: 'mac-x64',
-    icon: '',
+    icon: '💻',
     name: 'macOS',
     sub: 'Intel (x64)',
     match: a => a.name.endsWith('.dmg') && a.name.includes('x64'),
